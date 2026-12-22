@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.VangtiChai" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/teal</item>
+        <item name="colorPrimaryDark">@color/teal_dark</item>
+        <item name="colorAccent">@color/teal</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+
+    <style name="Amount">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">@dimen/amount_padding</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">@dimen/amount_text_size</item>
+    </style>
+
+    <style name="Note">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">@dimen/note_text_size</item>
+    </style>
+
+    <style name="NoteLabel" parent="Note" />
+
+    <style name="NoteCount" parent="Note">
+        <item name="android:layout_marginStart">@dimen/note_gap</item>
+    </style>
+
+    <style name="Key">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">@dimen/key_height</item>
+        <item name="android:layout_marginStart">@dimen/key_margin</item>
+        <item name="android:layout_marginTop">@dimen/key_margin</item>
+        <item name="android:layout_marginEnd">@dimen/key_margin</item>
+        <item name="android:layout_marginBottom">@dimen/key_margin</item>
+        <item name="android:background">@drawable/key_background</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">@dimen/key_text_size</item>
+    </style>
+</resources>

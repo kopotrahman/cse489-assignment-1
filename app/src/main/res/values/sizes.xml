@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Every size used by the layouts. Tablet overrides are in values-sw600dp/sizes.xml. -->
+<resources>
+    <dimen name="amount_text_size">24sp</dimen>
+    <dimen name="amount_padding">16dp</dimen>
+    <dimen name="note_text_size">20sp</dimen>
+    <dimen name="note_gap">4dp</dimen>
+    <dimen name="key_text_size">18sp</dimen>
+    <dimen name="key_height">60dp</dimen>
+    <dimen name="key_margin">3dp</dimen>
+    <!-- For keys lined up with the edge of another key, which already has the margin -->
+    <dimen name="key_aligned_margin">0dp</dimen>
+    <dimen name="key_corner_radius">4dp</dimen>
+    <dimen name="screen_margin">12dp</dimen>
+
+    <!-- Horizontal positions, as a fraction of the screen width -->
+    <item name="notes_axis_1" type="dimen" format="float">0.19</item>
+    <item name="keypad_start" type="dimen" format="float">0.4</item>
+    <item name="notes_axis_1_land" type="dimen" format="float">0.12</item>
+    <item name="notes_axis_2_land" type="dimen" format="float">0.36</item>
+    <item name="keypad_start_land" type="dimen" format="float">0.5</item>
+</resources>

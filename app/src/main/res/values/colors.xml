@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal">#FF008577</color>
+    <color name="teal_dark">#FF00574B</color>
+    <color name="background">#FFFAFAFA</color>
+    <color name="text">#FF212121</color>
+    <color name="key">#FFD6D7D7</color>
+    <color name="key_ripple">#FF9E9E9E</color>
+</resources>
